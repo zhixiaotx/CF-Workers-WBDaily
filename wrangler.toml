@@ -14,7 +14,7 @@ not_found_handling = "none"
 # 唯一 KV binding。部署前把 id 换成 `wrangler kv namespace create WB_KV` 的输出。
 [[kv_namespaces]]
 binding = "WB_KV"
-id = "c2ae825de41b4d3a83d97f358a87d5fa" #改成你自己的KV数据库id
+id = "d4ea67a55f124848b71b95f944b2a33a" #改成你自己的KV数据库id
 
 # 每 15 分钟轮询一次（UTC）。签到时刻是**每个账号各自的属性**（北京时间整点，卡片上设置）：
 # scheduled() 只挑出「自己那一小时 == 当前北京小时」的账号，其余触发只读 1 次 accounts 就返回。
